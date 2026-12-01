@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: cultural-creative-department
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
